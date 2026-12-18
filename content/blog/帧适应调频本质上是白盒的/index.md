@@ -2,7 +2,7 @@
 title: 'CPCS: 帧适应调频本质上是白盒的'
 date: 2026-12-12T16:12:00+08:00
 slug: cpcs-final
-draft: true
+draft: false
 ---
 
 # 帧适应调频本质上是白盒的
